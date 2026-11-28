@@ -18,6 +18,8 @@
 
 - [点选人物跟拍云台 v7](person-follow-camera/README.md) · 检测「人」并控制 CH1／CH2，点击人物框切换目标，显示检测框、追踪框及通道数值。
 
+- [iOS 图文提问与画面选动作](vision-prompts/README.md) · 两份完整 XML，拍照后提交问题或候选动作，包含兼容 iOS 应用、模型和验证条件。选动作功能用于原生结果预览。
+
 ## 使用 Codex 生成 Blockly XML
 
 ```sh

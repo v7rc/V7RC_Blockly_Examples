@@ -1,0 +1,61 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable type="String" id="image-data">screen_image_data</variable>
+  </variables>
+  <block type="v7rc_setup" id="5SM;guh!.8ap}nhkPe^O" x="40" y="40">
+    <statement name="statement">
+      <block type="v7rc_camera_enable" id=";ipcy(9h3B4fnOih8wG}">
+        <next>
+          <block type="v7rc_delay" id="iE.2)-a_~l@eokbee|J~">
+            <value name="DELAYTIME">
+              <shadow type="math_number" id=",+U?-.g$a/Z.FG4[{JC{">
+                <field name="NUM">1500</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="v7rc_camera_take_photo" id="ZgVxDDJv8Os$$Ft.PKF]">
+                <field name="VALUE">1</field>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="v7rc_screen_capture_feedback" id="$208@@fY`.W?G;?Us*Ln" x="40" y="300">
+    <statement name="DO">
+      <block type="v7rc_visual_decision" id="hvoFPDm[$*.,d1m,8DqL">
+        <value name="TASK">
+          <shadow type="text" id="tydT*nY1Sb~tWHo;P5*1">
+            <field name="TEXT">Choose the action best supported by the visible traffic sign.</field>
+          </shadow>
+        </value>
+        <value name="IMAGE">
+          <block type="variables_get" id="]0$Y1bE?;YKr4}G.IrkZ">
+            <field name="VAR" id="image-data" variabletype="String">screen_image_data</field>
+          </block>
+        </value>
+        <value name="OPTIONS">
+          <block type="lists_create_with" id="F%:~=h_X1i}%fP;USF*;">
+            <mutation items="3"></mutation>
+            <value name="ADD0">
+              <shadow type="text" id="CeFzco:r;5z4QaE6u!ep">
+                <field name="TEXT">Stop — red STOP sign or red traffic light</field>
+              </shadow>
+            </value>
+            <value name="ADD1">
+              <shadow type="text" id="cg;vzj;`9O9%!/L1zI3n">
+                <field name="TEXT">Proceed — green GO sign or green traffic light</field>
+              </shadow>
+            </value>
+            <value name="ADD2">
+              <shadow type="text" id="dy$PCRhd$7S44K]Q4!xM">
+                <field name="TEXT">Wait — unclear scene or no relevant sign</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+</xml>

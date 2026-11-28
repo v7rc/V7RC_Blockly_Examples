@@ -1,0 +1,53 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable type="String" id="image-data">screen_image_data</variable>
+    <variable type="String" id="answer">llm_feedback</variable>
+  </variables>
+  <block type="v7rc_setup" id="4ie5g==oerhdF4L?nKFl" x="40" y="40">
+    <statement name="statement">
+      <block type="v7rc_camera_enable" id="U:IvK*c3=Iw+QmnwGsB[">
+        <next>
+          <block type="v7rc_delay" id="+}=1#]jZb?;gA=@_YVbo">
+            <value name="DELAYTIME">
+              <shadow type="math_number" id="o43n?QNPm(Sqja16{5|k">
+                <field name="NUM">1500</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="v7rc_camera_take_photo" id="~4,eFMOC3Az$a$ZWwy.~">
+                <field name="VALUE">1</field>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="v7rc_screen_capture_feedback" id="3vI/Fg,U^nPBa,ub4DGw" x="40" y="300">
+    <statement name="DO">
+      <block type="v7rc_llm_image_request" id="KD%U7916jFy;]%avRn#U">
+        <value name="QUESTION">
+          <shadow type="text" id="|C0(+,yyRXbGd2$RmqW|">
+            <field name="TEXT">Describe the main objects in this image in one short sentence.</field>
+          </shadow>
+        </value>
+        <value name="IMAGE">
+          <block type="variables_get" id="s$}rZUtHgt_vMgyMP+FL">
+            <field name="VAR" id="image-data" variabletype="String">screen_image_data</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="v7rc_llm_assistant_feedback" id="T$TMl,Ih#$OKYftD):94" x="40" y="560">
+    <statement name="DO">
+      <block type="v7rc_set_notice" id="!+Ns|y=}I+D5Twujn#tJ">
+        <value name="NOTICETEXT">
+          <block type="variables_get" id="NM])mJim?%C-ty?3pOiN">
+            <field name="VAR" id="answer" variabletype="String">llm_feedback</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+</xml>

@@ -1,6 +1,6 @@
 ---
 name: v7rc-blockly-xml
-description: Create, edit, validate, or upload V7RC Blockly workspace XML, including camera, Canvas, sensors, voice chat, and robot control examples.
+description: Create, edit, validate, or upload V7RC Blockly workspace XML, including camera, Canvas, sensors, voice chat, iOS image questions, visual decisions, and robot control examples.
 ---
 
 # V7RC Blockly XML

@@ -21,4 +21,13 @@
 
 ## iOS 語音對話
 
-The public 1.1.0 catalog has no `MODE` field on `v7rc_voice_recorder_enable`. When targeting a compatible iOS test build, use the shipped [v3 and Canvas v4 examples](../../../../voice-chatbot/README.md) as editor-verified references for `CONVERSATION` and `CONVERSATION_CANVAS`. Older editor exports can drop the field. Preserve it during upload and validate against the target App’s bundled editor.
+Catalog 1.3.0 declares `v7rc_voice_recorder_enable.MODE` with `ONCE`, `CONVERSATION` and `CONVERSATION_CANVAS`. Use the live catalog and confirm that the target App supports the selected mode. The shipped [v3 and Canvas v4 examples](../../../../voice-chatbot/README.md) provide editor-verified references for `CONVERSATION` and `CONVERSATION_CANVAS`. Older editor exports can drop the field. Preserve it during upload and validate against the target App’s bundled editor.
+
+
+## iOS image questions and visual decisions
+
+- `v7rc_llm_image_request` has String inputs `QUESTION` and `IMAGE`; it generates `sendLLMImageRequest(question, image)`. Use an iOS App exposing that bridge and an installed, configured local model that accepts images. The existing top-level `v7rc_llm_assistant_feedback` event stores replies in the fixed String variable `llm_feedback`; its `DO` statement can display the reply with `v7rc_set_notice.NOTICETEXT`.
+- `v7rc_visual_decision` has String inputs `TASK`, `IMAGE` and Array input `OPTIONS`; it generates `previewVisualDecision(task, image, options)`. Supply 2 to 8 distinct action descriptions. The iOS validation App uses `V7RC_DECISION_QA`, MediaPipe Decision Maker and EmbeddingGemma 2 Vision 440M. The native window previews a recommendation and candidate scores. This preview provides no vehicle control or Blockly result callback; do not use a score as a motion command or promise a returned Blockly value.
+- Connect `IMAGE` to `screen_image_data` inside the photo callback, after camera capture has completed. Preserve the String variable declaration. The shipped examples open the camera, wait 1500 ms, request one photo, then submit it from `v7rc_screen_capture_feedback.DO`. Treat 1500 ms as an example delay to verify on the target phone.
+- Native toolbox visibility depends on bridge support or the visual-decision capability flag. Registration and website XML editing do not establish App execution support. The first model use may need a download; verified local installation is required for offline inference.
+- Use the [two complete vision workspaces](../../../../vision-prompts/README.md) or their public documentation copies. They passed local browser import, export and re-import, JavaScript syntax and mocked image callback/payload checks. These two XML workspaces still require camera and model verification in the target App.

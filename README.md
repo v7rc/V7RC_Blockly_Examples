@@ -24,6 +24,8 @@
 
 11. [點選人物跟拍雲台 v7](person-follow-camera/README.md)：偵測「人」並控制 CH1／CH2，點擊人物框更換追蹤目標，Canvas 顯示綠色人物框、粗紅色追蹤框及通道數值。
 
+12. [iOS 圖文提問與畫面選動作](vision-prompts/README.md)：兩份完整 XML，拍照後送出問題或候選動作，附上相容 iOS App、模型與驗證條件。選動作功能為原生結果預覽。
+
 ## 使用 Codex 生成 V7RC Blockly XML
 
 `v7rc-blockly-xml` Skill 會查閱 [V7RC Blockly 開發者文件](https://blocky.v7rc.io/docs/) 和 [線上積木型錄](https://blocky.v7rc.io/docs/block-catalog.json)，依照公開規格生成或修改可匯入的工作區 XML。
