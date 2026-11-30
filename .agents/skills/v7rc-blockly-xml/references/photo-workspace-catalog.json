@@ -1,0 +1,456 @@
+{
+  "catalogVersion": "1.4.0",
+  "workspaceFormat": "blockly-xml",
+  "blocklyVersion": "11.2.2",
+  "editorBranch": "main-v2",
+  "editorCommit": "f4e654afe3383b9cc8251fa0343f4095497f9f78",
+  "blocks": [
+    {
+      "type": "v7rc_photo_workspace_capture",
+      "label": "拍照到暫存",
+      "description": "Capture the current camera frame as the original image in memory.",
+      "categories": [
+        "V7RC"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [],
+      "inputs": [
+        {
+          "name": "DO",
+          "kind": "statement",
+          "checks": null
+        }
+      ],
+      "connections": {
+        "output": null,
+        "previous": {
+          "checks": null
+        },
+        "next": {
+          "checks": null
+        }
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "拍照到暫存",
+        "zh-Hans": "拍照到暂存",
+        "en": "Capture photo to memory",
+        "ja": "写真をメモリに撮影"
+      }
+    },
+    {
+      "type": "v7rc_photo_workspace_open",
+      "label": "選取圖檔到暫存",
+      "description": "Open the iOS file picker and store the selected image in memory.",
+      "categories": [
+        "V7RC"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [],
+      "inputs": [
+        {
+          "name": "DO",
+          "kind": "statement",
+          "checks": null
+        }
+      ],
+      "connections": {
+        "output": null,
+        "previous": {
+          "checks": null
+        },
+        "next": {
+          "checks": null
+        }
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "選取圖檔到暫存",
+        "zh-Hans": "选择图档到暂存",
+        "en": "Open image file to memory",
+        "ja": "画像ファイルをメモリに読み込む"
+      }
+    },
+    {
+      "type": "v7rc_photo_workspace_crop",
+      "label": "裁切照片區域（像素）",
+      "description": "Crop using top-left pixel coordinates and retain the original image.",
+      "categories": [
+        "V7RC"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [],
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "kind": "value",
+          "checks": [
+            "String"
+          ]
+        },
+        {
+          "name": "X",
+          "kind": "value",
+          "checks": [
+            "Number"
+          ]
+        },
+        {
+          "name": "Y",
+          "kind": "value",
+          "checks": [
+            "Number"
+          ]
+        },
+        {
+          "name": "WIDTH",
+          "kind": "value",
+          "checks": [
+            "Number"
+          ]
+        },
+        {
+          "name": "HEIGHT",
+          "kind": "value",
+          "checks": [
+            "Number"
+          ]
+        },
+        {
+          "name": "DO",
+          "kind": "statement",
+          "checks": null
+        }
+      ],
+      "connections": {
+        "output": null,
+        "previous": {
+          "checks": null
+        },
+        "next": {
+          "checks": null
+        }
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "裁切照片區域（像素）",
+        "zh-Hans": "裁切照片区域（像素）",
+        "en": "Crop photo region (pixels)",
+        "ja": "写真の領域を切り抜く（ピクセル）"
+      }
+    },
+    {
+      "type": "v7rc_photo_workspace_save",
+      "label": "將圖片儲存到相簿",
+      "description": "Write the image to the iOS Photos library.",
+      "categories": [
+        "V7RC"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [],
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "kind": "value",
+          "checks": [
+            "String"
+          ]
+        },
+        {
+          "name": "DO",
+          "kind": "statement",
+          "checks": null
+        }
+      ],
+      "connections": {
+        "output": null,
+        "previous": {
+          "checks": null
+        },
+        "next": {
+          "checks": null
+        }
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "將圖片儲存到相簿",
+        "zh-Hans": "将图片保存到相册",
+        "en": "Save image to Photos",
+        "ja": "画像を写真に保存"
+      }
+    },
+    {
+      "type": "v7rc_photo_workspace_draw",
+      "label": "在 Canvas 顯示圖片",
+      "description": "Add an image to a named group on a selected Canvas.",
+      "categories": [
+        "Draw"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [
+        {
+          "name": "LAYER",
+          "kind": "dropdown",
+          "defaultValue": "0",
+          "options": [
+            {
+              "label": "0",
+              "value": "0"
+            },
+            {
+              "label": "1",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "name": "IMAGE_LAYER",
+          "kind": "value",
+          "checks": [
+            "String"
+          ]
+        },
+        {
+          "name": "IMAGE",
+          "kind": "value",
+          "checks": [
+            "String"
+          ]
+        },
+        {
+          "name": "X",
+          "kind": "value",
+          "checks": [
+            "Number"
+          ]
+        },
+        {
+          "name": "Y",
+          "kind": "value",
+          "checks": [
+            "Number"
+          ]
+        },
+        {
+          "name": "WIDTH",
+          "kind": "value",
+          "checks": [
+            "Number"
+          ]
+        },
+        {
+          "name": "HEIGHT",
+          "kind": "value",
+          "checks": [
+            "Number"
+          ]
+        },
+        {
+          "name": "DO",
+          "kind": "statement",
+          "checks": null
+        }
+      ],
+      "connections": {
+        "output": null,
+        "previous": {
+          "checks": null
+        },
+        "next": {
+          "checks": null
+        }
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "在 Canvas 顯示圖片",
+        "zh-Hans": "在 Canvas 显示图片",
+        "en": "Display image on Canvas",
+        "ja": "キャンバスに画像を表示"
+      }
+    },
+    {
+      "type": "v7rc_photo_workspace_remove",
+      "label": "移除 Canvas 圖片",
+      "description": "Remove all images in the named group on the selected Canvas.",
+      "categories": [
+        "Draw"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [
+        {
+          "name": "LAYER",
+          "kind": "dropdown",
+          "defaultValue": "0",
+          "options": [
+            {
+              "label": "0",
+              "value": "0"
+            },
+            {
+              "label": "1",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "name": "IMAGE_LAYER",
+          "kind": "value",
+          "checks": [
+            "String"
+          ]
+        },
+        {
+          "name": "DO",
+          "kind": "statement",
+          "checks": null
+        }
+      ],
+      "connections": {
+        "output": null,
+        "previous": {
+          "checks": null
+        },
+        "next": {
+          "checks": null
+        }
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "移除 Canvas 圖片",
+        "zh-Hans": "移除 Canvas 图片",
+        "en": "Remove Canvas image",
+        "ja": "キャンバスの画像を削除"
+      }
+    },
+    {
+      "type": "v7rc_photo_workspace_original",
+      "label": "暫存照片",
+      "description": "Return the original image as a Base64 JPEG string.",
+      "categories": [
+        "V7RC"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [],
+      "inputs": [],
+      "connections": {
+        "output": {
+          "checks": [
+            "String"
+          ]
+        },
+        "previous": null,
+        "next": null
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "暫存照片",
+        "zh-Hans": "暂存照片",
+        "en": "Captured photo",
+        "ja": "メモリ内の元画像"
+      }
+    },
+    {
+      "type": "v7rc_photo_workspace_cropped",
+      "label": "裁切結果圖片",
+      "description": "Return the latest cropped image as a Base64 JPEG string.",
+      "categories": [
+        "V7RC"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [],
+      "inputs": [],
+      "connections": {
+        "output": {
+          "checks": [
+            "String"
+          ]
+        },
+        "previous": null,
+        "next": null
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "裁切結果圖片",
+        "zh-Hans": "裁切结果图片",
+        "en": "Cropped image",
+        "ja": "切り抜いた画像"
+      }
+    },
+    {
+      "type": "v7rc_photo_workspace_status",
+      "label": "圖片操作狀態",
+      "description": "Return the latest native photo operation status string.",
+      "categories": [
+        "V7RC"
+      ],
+      "visibility": "toolbox",
+      "source": "src/blocks/v7rc/photoWorkspaceBlocks.js",
+      "generator": true,
+      "fields": [],
+      "inputs": [],
+      "connections": {
+        "output": {
+          "checks": [
+            "String"
+          ]
+        },
+        "previous": null,
+        "next": null
+      },
+      "hasMutator": false,
+      "runtimeRequirements": [
+        "Compatible V7RC iOS app with photoWorkspaceAction and photoWorkspaceReply"
+      ],
+      "labels": {
+        "zh-Hant": "圖片操作狀態",
+        "zh-Hans": "图片操作状态",
+        "en": "Image operation status",
+        "ja": "画像操作のステータス"
+      }
+    }
+  ]
+}

@@ -25,6 +25,7 @@
 11. [點選人物跟拍雲台 v7](person-follow-camera/README.md)：偵測「人」並控制 CH1／CH2，點擊人物框更換追蹤目標，Canvas 顯示綠色人物框、粗紅色追蹤框及通道數值。
 
 12. [iOS 圖文提問與畫面選動作](vision-prompts/README.md)：兩份完整 XML，拍照後送出問題或候選動作，附上相容 iOS App、模型與驗證條件。選動作功能為原生結果預覽。
+13. [iOS 暫存照片與 Canvas 圖片組](photo-workspace/README.md) — 兩份 XML 示範拍照、裁切、圖文提問、選取圖檔、圖片分組與相簿儲存。
 
 ## 使用 Codex 生成 V7RC Blockly XML
 

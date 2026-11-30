@@ -19,6 +19,7 @@ This repository contains programming examples for V7RC Blockly.
 - [Tap-to-select person-following camera v7](person-follow-camera/README.md) · Pan/tilt control on CH1/CH2, tap a person to switch targets, and Canvas overlays with tracking and channel diagnostics. Requires the model label「人」and a compatible iOS app.
 
 - [iOS image questions and visual decisions](vision-prompts/README.md) · Two complete XML workspaces with camera callbacks, native bridge and model requirements. Visual decisions preview native results.
+- [iOS photo workspace and Canvas image groups](photo-workspace/README.md) · Two XML workspaces cover capture, crop, image questions, file selection, image groups and saving to Photos.
 
 ## Generate Blockly XML with Codex
 
